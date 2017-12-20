@@ -1,0 +1,26 @@
+echo "# kyle1" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/kfirmstone/kyle1.git
+git push -u origin master
+<html>
+<head>
+</head>
+<body>
+<h1> Kyle Firmstone</h1>
+Crunch Master Trainer
+<br>
+CSCS
+<p>
+My philosophy focuses on continual lifelong learning as I work towards enhancing the well-being of my clients by empowering them with the knowledge, skills, support, guidance and resources to assist and inspire them on their journey to a healthier life. Together we will transform your quality of life through active participation in regular fitness activities and the integration of guided fitness programs, to make your health goals become a reality, in a caring, fun, and dynamic environment.
+</p>
+<a href="www.nike.com">
+<img src="https://scontent-sea1-1.cdninstagram.com/t51.2885-19/s150x150/14533693_1714036005579833_3587871874983395328_a.jpg" alt="Snatch">
+</a>
+<br>
+<a href="mailto:kfirmstonecpt@gmail.com">My E-mail</a>
+<br>
+<a href="607-221-4958">My Phone</a>
+</body>
+</html>
